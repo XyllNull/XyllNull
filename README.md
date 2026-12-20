@@ -1,6 +1,6 @@
 ![XyllNull — a treasure chest by a moonlit lake](./banner.png)
 
-[Português (Brasil)](./README.pt-BR.md) · [Discord](https://discord.com/users/517767032440356884)
+[Português (Brasil)](./README.pt-BR.md)
 
 I’m XyllNull, a game translator and modder from Brazil. I’ve worked on translations for **Plants vs. Zombies: Fusion**, **DELTARUNE**, **UNDERTALE**, and a bunch of games made with **RPG Maker**.
 
